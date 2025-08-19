@@ -1,7 +1,6 @@
 
 
-
-https://github.com/tom8jerry05/TomBile/readme/record.mp4
+(./readme/record.mp4?raw=true)
 
 
 <h1 align="center">TomBile - Monetize your data</h1>

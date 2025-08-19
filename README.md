@@ -1,6 +1,6 @@
 
 
-[![Watch the demo](./readme/record.png)](https://github.com/tom8jerry05/TomBile/raw/readme/record.mp4)
+![Demo](./readme/record.gif)
 
 
 <h1 align="center">TomBile - Monetize your data</h1>
